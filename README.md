@@ -3,6 +3,15 @@
 Thay thế Acer Care Center bằng một ứng dụng Windows **một file duy nhất**, không service nền,
 không telemetry, không phụ thuộc .NET / WebView2 / VC++ Redistributable.
 
+## Tải xuống
+
+**[⬇ Tải AcerCareSetup.exe (8,2 MB)](https://github.com/tranhle123452020-collab/acercare/releases/latest/download/AcerCareSetup.exe)**
+
+Hoặc [bản ZIP kèm hướng dẫn tiếng Việt (4,28 MB)](https://github.com/tranhle123452020-collab/acercare/releases/latest/download/AcerCare-v1.0.zip) · [Tất cả bản phát hành](https://github.com/tranhle123452020-collab/acercare/releases)
+
+Double-click file tải về → bấm **Yes** khi Windows hỏi quyền → **Cài đặt** → **Mở AcerCare**.
+Chạy được trên Windows 10/11 x64, không cần cài thêm thành phần nào.
+
 Giao diện dựng theo bố cục Acer Care Center gốc (sidebar 6 mục, header 4 icon, tab gạch chân)
 với phong cách liquid glass: kính mờ, viền sáng, đổ bóng mềm, nền gradient.
 
