@@ -1,0 +1,20 @@
+# Build artifacts
+rust/target/
+rust/crates/acercare-setup/payload/
+
+# Generated distributables (build with build.ps1)
+dist/
+*.exe
+*.msi
+
+# Logs and local diagnostics
+*.log
+diagnose/
+acer-diagnose-*.txt
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

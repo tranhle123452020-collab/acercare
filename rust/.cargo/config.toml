@@ -1,0 +1,7 @@
+# Link CRT tĩnh -> file .exe chạy được trên máy chưa cài VC++ Redistributable.
+# Đây là điều kiện để "người khác chỉ cần copy 1 file là dùng".
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[alias]
+build-all = "build --release --workspace"

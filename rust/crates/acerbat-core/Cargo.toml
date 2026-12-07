@@ -1,0 +1,13 @@
+[package]
+name = "acerbat-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Lõi điều khiển giới hạn sạc pin Acer qua ACPI-WMI"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+windows.workspace = true

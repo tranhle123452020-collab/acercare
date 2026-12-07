@@ -1,0 +1,20 @@
+[package]
+name = "acercare-setup"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Bộ cài đặt một file cho AcerCare"
+
+[[bin]]
+name = "AcerCareSetup"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+acerbat-core = { path = "../acerbat-core" }
+windows.workspace = true
+eframe = { version = "0.31", default-features = false, features = [
+    "default_fonts",
+    "glow",
+] }
